@@ -1,10 +1,10 @@
 {
   "model": "New-380",
   "applicationId": "com.noks.new380",
-  "versionCode": 8,
-  "versionName": "0.6.1",
-  "size": 3756496,
-  "sha256": "02b04fa14d1a7389fe2532520533497d696dd1915671a56860faf7db1f532029",
-  "notes": "新增应用内更新。在「我的」中检查版本、下载并验证安装包。支持双源切换。",
-  "notesEn": "Check for app updates in Profile. Download and verify updates using two mirrors."
+  "versionCode": 9,
+  "versionName": "0.6.2",
+  "size": 3760592,
+  "sha256": "98b132457ad7ea900c9664e8b5fb59dd368c4b053c4925d2889db5d449410a06",
+  "notes": "优化首页、仪表、电子手册和「我的」页面，区分等待读数、数据无效和未接入。新增内部版本号、上次检查时间和双源更新状态。",
+  "notesEn": "Refined Home, Gauges, Guide and Profile. See missing and unavailable readings, build number, last check and update status for each mirror."
 }
