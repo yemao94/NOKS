@@ -1,0 +1,10 @@
+{
+  "model": "New-380",
+  "applicationId": "com.noks.new380",
+  "versionCode": 7,
+  "versionName": "0.6.1",
+  "size": 3756496,
+  "sha256": "ac8e8c65e5357a48fab698d422b27178b0b2dccc3f04f706055c67339fc9dbc0",
+  "notes": "新增应用内更新。在「我的」中检查版本、下载并验证安装包。支持双源切换。",
+  "notesEn": "Check for app updates in Profile. Download and verify updates using two mirrors."
+}
