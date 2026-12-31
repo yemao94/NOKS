@@ -1,10 +1,10 @@
 {
   "model": "New-380",
   "applicationId": "com.noks.new380",
-  "versionCode": 9,
-  "versionName": "0.6.2",
-  "size": 3760592,
-  "sha256": "98b132457ad7ea900c9664e8b5fb59dd368c4b053c4925d2889db5d449410a06",
-  "notes": "优化首页、仪表、电子手册和「我的」页面，区分等待读数、数据无效和未接入。新增内部版本号、上次检查时间和双源更新状态。",
-  "notesEn": "Refined Home, Gauges, Guide and Profile. See missing and unavailable readings, build number, last check and update status for each mirror."
+  "versionCode": 10,
+  "versionName": "0.6.3",
+  "size": 3764688,
+  "sha256": "d3682e12eb7f839726edbbf876e8d9745c277c0eaa81f88cd5034533da12165d",
+  "notes": "优先检查本机已连接的仪表，兼容分开发送的蓝牙广播与设备名。连接详情可区分未发现仪表、连接失败和未收到读数。",
+  "notesEn": "Check an existing local display connection before scanning. Match split BLE advertisements and explain discovery, connection and telemetry failures."
 }
